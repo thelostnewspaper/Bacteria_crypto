@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+
+# Output files and visualizations
+output/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+!IEEEtran_HOWTO.pdf
+
+# Video inputs (user-supplied media)
+*.mp4
+*.avi
+*.mov
+
+# IDE configurations
+.vscode/
+.idea/
